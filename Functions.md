@@ -1,5 +1,5 @@
 # Functions:
-* isTimeInPastOf
+* [**isTimeInPastOf**](https://github.com/Bios-Marcel/DateUtil/wiki/Functions#istimeinpastof)
 * isDateInPastOf
 * isTimeInPast
 * isDateInPast
@@ -7,6 +7,8 @@
 * isDateTimeInPast
 
 ## isTimeInPastOf
+
+Returns the difference between two times.
 
 > * **Parameters**
 >  * hour the hour of the first time
