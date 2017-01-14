@@ -8,7 +8,7 @@
 
 ## isTimeInPastOf
 
-> * ** Parameters**
+> * **Parameters**
 >   * hour
 >   * minute
 >   * second
