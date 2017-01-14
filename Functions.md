@@ -15,4 +15,4 @@
 >   * hour2
 >   * minute2
 >   * second2
-> * ** Returns**
+> * **Returns**
