@@ -5,16 +5,17 @@ By default, this is set to `1`.
 
 Either you change the defintion of INITIAL_YEAR inside of the include
 
->
-```Pawn
+
+> ```Pawn
 #if !defined INITIAL_YEAR
 	#define INITIAL_YEAR 1
 #endif
-```
->
+> ```
 
 or you put
 
-> `#define INITIAL_YEAR NUMBER`
+> ```Pawn
+#define INITIAL_YEAR NUMBER
+> ```
 
 before including the library.
