@@ -1,3 +1,5 @@
+Down below is a list of all functions including their description, parameters and what they return.
+
 # Functions:
 * [**isTimeInPastOf**](https://github.com/Bios-Marcel/DateUtil/wiki/Functions#istimeinpastof)
 * [**isDateInPastOf**](https://github.com/Bios-Marcel/DateUtil/wiki/Functions#isdateinpastof)
