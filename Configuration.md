@@ -1,5 +1,5 @@
 # Configurable:
-* [**Initial Year**](https://github.com/Bios-Marcel/DateUtil/wiki/Functions#initial year)
+* [**Initial Year**](https://github.com/Bios-Marcel/Date-Time-Util/wiki/Configuration#initial-year)
 
 
 # Initial Year
