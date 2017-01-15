@@ -1,3 +1,7 @@
+# Configurable:
+* [**Initial Year**](https://github.com/Bios-Marcel/DateUtil/wiki/Functions#initial year)
+
+
 # Initial Year
 Defines the initial year, this important when using methods like `DaysToDate`/`DateToDays`, since it will affect the result.
 By default, this is set to `1`.
