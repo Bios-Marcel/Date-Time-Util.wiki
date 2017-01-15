@@ -1,4 +1,4 @@
-Welcome to the DateUtil wiki.
+Welcome to the DateUtil wiki. The documentation is not yet finished.
 
 # Contents:
 * **Home**
